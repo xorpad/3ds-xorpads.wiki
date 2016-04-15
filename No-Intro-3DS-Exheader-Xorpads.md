@@ -18,22 +18,6 @@ Number | Title | CRC32
 
 ## Missing Nintendo - New Nintendo 3DS (DLC)
 
-Number | Title | CRC32
--------|-------|------
-z001 | Binding of Isaac - Rebirth, The (USA) (eShop) | 6DEE3D72
-z002 | Binding of Isaac - Rebirth, The (USA) (v1.051) (eShop) | BBD6860F
-z003 | Binding of Isaac - Rebirth, The (USA) (v1.052) (eShop) | 3F8A3535
-z004 | Donkey Kong Country (USA, Europe) (SNES) (Virtual Console) | B028A6CA
-z005 | F-Zero (USA, Europe) (SNES) (Virtual Console) | 4BCBAAB5
-z006 | Legend of Zelda, The - A Link to the Past (USA, Europe) (SNES) (Virtual Console) | 3FEB01D4
-z007 | Super Metroid (USA, Europe) (SNES) (Virtual Console) | 65268E46
-z008 | Super Mario Kart (USA, Europe) (SNES) (Virtual Console) | E491E953
-z009 | EarthBound (USA, Europe) (SNES) (Virtual Console) | 7B95C740
-z010 | Super Mario World (USA, Europe) (SNES) (Virtual Console) | 1E682D71
-z011 | Donkey Kong Country 2 - Diddy's Kong Quest (USA, Europe) (SNES) (Virtual Console) | AD4FF5EB
-z012 | Pilotwings (USA, Europe) (SNES) (Virtual Console) | 4F873B87
-z013 | Mother 2 - Gyiyg no Gyakushuu (Japan) (SNES) (Virtual Console) | BEC041A4
-
 ## Missing Nintendo - Nintendo 3DS
 
 Number | Title | CRC32
@@ -49,12 +33,6 @@ Number | Title | CRC32
 0583 | 3D Classics - Twinbee (Europe) (eShop) | B317C86D
 0584 | Mario & Sonic at the London 2012 Olympic Games - Virtual Card Album (Europe) (En,Fr,De,Es,It) (eShop) | CBC51EAE
 z013 | Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It) (Legit Cia) | 05C29425
-z140 | Mini-Mario & Friends - amiibo Challenge (Japan) (eShop) | C70D0CDA
-z174 | AiRace Xeno (Europe) (eShop) | 1D2B7F8E
-z234 | Petit Novel Series - Harvest December (Europe) (eShop) | CE11F56F
-z301 | Legend of Dark Witch, The - Chronicle 2D ACT (Europe) (Rev 1) (eShop) | FBF6C871
-z302 | Bingo de NouTore - BinTore (Japan) (eShop) | 9C2DDF14
-z303 | Blast 'Em Bunnies (USA) (eShop) | 045C4A48
 z304 | Real Dasshutsu Game x Nintendo 3DS - Chou Hakai Keikaku Kara no Dasshutsu (Japan) (eShop) | 42FF8B38
 z305 | Sadame (Europe) (eShop) | 8345E657
 z306 | NicoNico (Japan) (Rev 1) (eShop) | EB5A142C
@@ -106,19 +84,19 @@ Number | Title | CRC32 | Exheader Xorpad
 
 Number | Title | CRC32 | Exheader Xorpad
 -------|-------|-------|----------------
-z001 | Binding of Isaac - Rebirth, The (USA) (eShop) | 6DEE3D72 | 
-z002 | Binding of Isaac - Rebirth, The (USA) (v1.051) (eShop) | BBD6860F | 
-z003 | Binding of Isaac - Rebirth, The (USA) (v1.052) (eShop) | 3F8A3535 | 
-z004 | Donkey Kong Country (USA, Europe) (SNES) (Virtual Console) | B028A6CA | 
-z005 | F-Zero (USA, Europe) (SNES) (Virtual Console) | 4BCBAAB5 | 
-z006 | Legend of Zelda, The - A Link to the Past (USA, Europe) (SNES) (Virtual Console) | 3FEB01D4 | 
-z007 | Super Metroid (USA, Europe) (SNES) (Virtual Console) | 65268E46 | 
-z008 | Super Mario Kart (USA, Europe) (SNES) (Virtual Console) | E491E953 | 
-z009 | EarthBound (USA, Europe) (SNES) (Virtual Console) | 7B95C740 | 
-z010 | Super Mario World (USA, Europe) (SNES) (Virtual Console) | 1E682D71 | 
-z011 | Donkey Kong Country 2 - Diddy's Kong Quest (USA, Europe) (SNES) (Virtual Console) | AD4FF5EB | 
-z012 | Pilotwings (USA, Europe) (SNES) (Virtual Console) | 4F873B87 | 
-z013 | Mother 2 - Gyiyg no Gyakushuu (Japan) (SNES) (Virtual Console) | BEC041A4 | 
+z001 | Binding of Isaac - Rebirth, The (USA) (eShop) | 6DEE3D72 | [000400000F700800](../raw/master/000400000F700800.6dee3d72.Main.exheader.xorpad)
+z002 | Binding of Isaac - Rebirth, The (USA) (v1.051) (eShop) | BBD6860F | [000400000F700800](../raw/master/000400000F700800.bbd6860f.Main.exheader.xorpad)
+z003 | Binding of Isaac - Rebirth, The (USA) (v1.052) (eShop) | 3F8A3535 | [000400000F700800](../raw/master/000400000F700800.3f8a3535.Main.exheader.xorpad)
+z004 | Donkey Kong Country (USA, Europe) (SNES) (Virtual Console) | B028A6CA | [000400000F701B00](../raw/master/000400000F701B00.b028a6ca.Main.exheader.xorpad)
+z005 | F-Zero (USA, Europe) (SNES) (Virtual Console) | 4BCBAAB5 | [000400000F701900](../raw/master/000400000F701900.4bcbaab5.Main.exheader.xorpad)
+z006 | Legend of Zelda, The - A Link to the Past (USA, Europe) (SNES) (Virtual Console) | 3FEB01D4 | [000400000F701000](../raw/master/000400000F701000.3feb01d4.Main.exheader.xorpad)
+z007 | Super Metroid (USA, Europe) (SNES) (Virtual Console) | 65268E46 | [000400000F701200](../raw/master/000400000F701200.65268e46.Main.exheader.xorpad)
+z008 | Super Mario Kart (USA, Europe) (SNES) (Virtual Console) | E491E953 | [000400000F701400](../raw/master/000400000F701400.e491e953.Main.exheader.xorpad)
+z009 | EarthBound (USA, Europe) (SNES) (Virtual Console) | 7B95C740 | [000400000F701600](../raw/master/000400000F701600.7b95c740.Main.exheader.xorpad)
+z010 | Super Mario World (USA, Europe) (SNES) (Virtual Console) | 1E682D71 | [000400000F700E00](../raw/master/000400000F700E00.1e682d71.Main.exheader.xorpad)
+z011 | Donkey Kong Country 2 - Diddy's Kong Quest (USA, Europe) (SNES) (Virtual Console) | AD4FF5EB | [000400000F702000](../raw/master/000400000F702000.ad4ff5eb.Main.exheader.xorpad)
+z012 | Pilotwings (USA, Europe) (SNES) (Virtual Console) | 4F873B87 | [000400000F702200](../raw/master/000400000F702200.4f873b87.Main.exheader.xorpad)
+z013 | Mother 2 - Gyiyg no Gyakushuu (Japan) (SNES) (Virtual Console) | BEC041A4 | [000400000F701500](../raw/master/000400000F701500.bec041a4.Main.exheader.xorpad)
 
 ## Nintendo - Nintendo 3DS
 
@@ -2334,7 +2312,7 @@ z136 | Simple DL Series Vol. 34 - The Misshitsu Kara no Dasshutsu - Fushigi Hakk
 z137 | Simple DL Series Vol. 39 - The Misshitsu Kara no Dasshutsu - Nou o Kitaeru Sports Gym Hen (Japan) (eShop) | 6992F41E | [000400000017AA00](../raw/master/000400000017AA00.6992f41e.Main.exheader.xorpad)
 z138 | Bloo Kid 2 (Japan) (eShop) | 9C336DC9 | [000400000016B500](../raw/master/000400000016B500.9c336dc9.Main.exheader.xorpad)
 z139 | Pokemon Picross (World) (En,Ja,Fr,De,Es,It) (eShop) | 57AF96CC | [000400000017C100](../raw/master/000400000017C100.57af96cc.Main.exheader.xorpad)
-z140 | Mini-Mario & Friends - amiibo Challenge (Japan) (eShop) | C70D0CDA | 
+z140 | Mini-Mario & Friends - amiibo Challenge (Japan) (eShop) | C70D0CDA | [000400000016C100](../raw/master/000400000016C100.c70d0cda.Main.exheader.xorpad)
 z141 | 3D Classics Urban Champion (Europe) (eShop) | B8561C4E | [0004000000054F00](../raw/master/0004000000054F00.b8561c4e.Main.exheader.xorpad)
 z142 | Toki Tori 3D (Europe) (En,Fr,De,Es,It) (eShop) | BD367BAD | [000400000016DC00](../raw/master/000400000016DC00.bd367bad.Main.exheader.xorpad)
 z143 | Johnny's Payday Panic (Europe) (En,Fr,De,Es,It) (eShop) [b] | 9841392E | [0004000000182A00](../raw/master/0004000000182A00.9841392e.Main.exheader.xorpad)
@@ -2368,7 +2346,7 @@ z170 | Ocean Runner (Europe) (En,Fr,De,Es,It) (eShop) | CAF8C7C7 | [00040000000F
 z171 | Tappingo 2 (Europe) (eShop) | 30A1B4E7 | [000400000016C800](../raw/master/000400000016C800.30a1b4e7.Main.exheader.xorpad)
 z172 | Illvelo Dillinjah (Japan) (eShop) | F1635D58 | [0004000000136400](../raw/master/0004000000136400.f1635d58.Main.exheader.xorpad)
 z173 | Quell Memento (Europe) (eShop) | FD9AED5D | [0004000000117A00](../raw/master/0004000000117A00.fd9aed5d.Main.exheader.xorpad)
-z174 | AiRace Xeno (Europe) (eShop) | 1D2B7F8E | 
+z174 | AiRace Xeno (Europe) (eShop) | 1D2B7F8E | [0004000000129600](../raw/master/0004000000129600.1d2b7f8e.Main.exheader.xorpad)
 z175 | Simple DL Series Vol. 1 - The Misshitsu Kara no Dasshutsu - Fushigina Kuma Donaru Burger Hen (Japan) (eShop) | 9CAECDB1 | [0004000000052700](../raw/master/0004000000052700.9caecdb1.Main.exheader.xorpad)
 z176 | Shovel Knight + Shovel Knight - Plague of Shadows (USA) (En,Fr,De,Es,It) (v2.2) (eShop) | 5E9B4AD8 | [0004000000119A00](../raw/master/0004000000119A00.5e9b4ad8.Main.exheader.xorpad)
 z177 | Shovel Knight + Shovel Knight - Plague of Shadows (Europe) (En,Fr,De,Es,It) (v2.2) (eShop) | 199CBD19 | [000400000012CB00](../raw/master/000400000012CB00.199cbd19.Main.exheader.xorpad)
@@ -2428,7 +2406,7 @@ z230 | Metroid II - Return of Samus (USA) (Rev 1) (GB) (Virtual Console) | D0974
 z231 | Swapnote (USA) (En,Fr,Es,Pt) (Rev 1) (eShop) | 409F3A17 | [0004000000051700](../raw/master/0004000000051700.409f3a17.Main.exheader.xorpad)
 z232 | Legend of Zelda, The (USA) (Rev 2) (NES) (Virtual Console) | 6AD4A1E5 | [000400000006F100](../raw/master/000400000006F100.6ad4a1e5.Main.exheader.xorpad)
 z233 | Petit Novel Series - Harvest December (USA) (eShop) | 538944F9 | [0004000000182800](../raw/master/0004000000182800.538944f9.Main.exheader.xorpad)
-z234 | Petit Novel Series - Harvest December (Europe) (eShop) | CE11F56F | 
+z234 | Petit Novel Series - Harvest December (Europe) (eShop) | CE11F56F | [0004000000182400](../raw/master/0004000000182400.ce11f56f.Main.exheader.xorpad)
 z235 | Legend of Zelda, The - Oracle of Seasons (Europe) (En,Fr,De,Es,It) (GBC) (Virtual Console) | AC1632E3 | [0004000000058D00](../raw/master/0004000000058D00.ac1632e3.Main.exheader.xorpad)
 z236 | Donkey Kong - Original Edition (USA) (NES) (Virtual Console) | 6459C4EA | [000400000006F400](../raw/master/000400000006F400.6459c4ea.Main.exheader.xorpad)
 z237 | Magic Hammer, The (USA) (eShop) | 9E343B0C | [000400000016F300](../raw/master/000400000016F300.9e343b0c.Main.exheader.xorpad)
@@ -2495,9 +2473,9 @@ z297 | Pokemon Shuffle (World) (En,Ja,Fr,De,Es,It) (eShop) | 46EBD78D | [0004000
 z298 | Pokemon Shuffle (World) (En,Ja,Fr,De,Es,It) (Rev 3) (eShop) | 90DF668F | [0004000000141000](../raw/master/0004000000141000.90df668f.Main.exheader.xorpad)
 z299 | Flipnote Studio 3D (Europe) (En,Fr,De,Es,It) (eShop) | 99BC79C4 | [00040000000C6700](../raw/master/00040000000C6700.99bc79c4.Main.exheader.xorpad)
 z300 | Flipnote Studio 3D (Europe) (En,Fr,De,Es,It) (Rev 1) (eShop) | 0F669D81 | [00040000000C6700](../raw/master/00040000000C6700.0f669d81.Main.exheader.xorpad)
-z301 | Legend of Dark Witch, The - Chronicle 2D ACT (Europe) (Rev 1) (eShop) | FBF6C871 | 
-z302 | Bingo de NouTore - BinTore (Japan) (eShop) | 9C2DDF14 | 
-z303 | Blast 'Em Bunnies (USA) (eShop) | 045C4A48 | 
+z301 | Legend of Dark Witch, The - Chronicle 2D ACT (Europe) (Rev 1) (eShop) | FBF6C871 | [0004000000148500](../raw/master/0004000000148500.fbf6c871.Main.exheader.xorpad)
+z302 | Bingo de NouTore - BinTore (Japan) (eShop) | 9C2DDF14 | [0004000000190600](../raw/master/0004000000190600.9c2ddf14.Main.exheader.xorpad)
+z303 | Blast 'Em Bunnies (USA) (eShop) | 045C4A48 | [0004000000107700](../raw/master/0004000000107700.045c4a48.Main.exheader.xorpad)
 z304 | Real Dasshutsu Game x Nintendo 3DS - Chou Hakai Keikaku Kara no Dasshutsu (Japan) (eShop) | 42FF8B38 | 
 z305 | Sadame (Europe) (eShop) | 8345E657 | 
 z306 | NicoNico (Japan) (Rev 1) (eShop) | EB5A142C | 
