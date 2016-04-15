@@ -1,30 +1,58 @@
-    #!/usr/bin/env bash
+```sh
+#!/usr/bin/env bash
 
-    shopt -s nullglob
+shopt -s nullglob
 
-    # Use RomCenter numbered dats
+# Use RomCenter numbered dats
 
-    print_table() {
+print_table() {
+    entries=()
+    missing=()
+
+    while IFS="$(printf '\xac')" read -r _ title _ _ _ _ crc _; do
+        [ -n "$crc" ] || continue
+        xorpad=$(echo *.${crc,,}.Main.exheader.xorpad)
+        read -r number _ title <<< "$title"
+        entries+=("$number | $title | $crc | ${xorpad:+"[${xorpad:0:16}](../raw/master/$xorpad)"}")
+        if [ -z "$xorpad" ]; then
+            missing+=("$number | $title | $crc")
+        fi
+    done
+
+    if [ "$1" = missing -a ${#missing[@]} -gt 0 ]; then
+        echo
+        echo "Number | Title | CRC32"
+        echo "-------|-------|------"
+
+        printf '%s\n' "${missing[@]}"
+    fi
+
+    if [ "$1" != missing ]; then
         echo
         echo "Number | Title | CRC32 | Exheader Xorpad"
         echo "-------|-------|-------|----------------"
-
-        while IFS="$(printf '\xac')" read -r _ title _ _ _ _ crc _; do
-                [ -n "$crc" ] || continue
-                xorpad=$(echo *.${crc,,}.Main.exheader.xorpad)
-                read -r number _ title <<< "$title"
-                echo "$number | $title | $crc | ${xorpad:+"[$xorpad](../raw/master/$xorpad)"}"
-        done
-
-        echo
-    }
-
-    echo "# No-Intro 3DS Exheader Xorpads"
+        printf '%s\n' "${entries[@]}"
+    fi
     echo
-    echo "## Nintendo - Nintendo 3DS"
+}
 
-    print_table < "./Nintendo - Nintendo 3DS ("[0-9]*.dat
+echo "### Navigate this page:"
+echo "1. [Missing Nintendo - Nintendo 3DS](#missing-nintendo---nintendo-3ds)"
+echo "1. [Missing Nintendo - Nintendo 3DS (DLC)](#missing-nintendo---nintendo-3ds-dlc)"
+echo "1. [Nintendo - Nintendo 3DS](#nintendo---nintendo-3ds)"
+echo "1. [Nintendo - Nintendo 3DS (DLC)](#nintendo---nintendo-3ds-dlc)"
+echo
 
-    echo "## Nintendo - Nintendo 3DS (DLC)"
+echo "## Missing Nintendo - Nintendo 3DS"
+print_table missing < "./Nintendo - Nintendo 3DS ("[0-9]*.dat
 
-    print_table < "./Nintendo - Nintendo 3DS (DLC) "*.dat
+echo "## Missing Nintendo - Nintendo 3DS (DLC)"
+print_table missing < "./Nintendo - Nintendo 3DS (DLC) "*.dat
+
+echo "## Nintendo - Nintendo 3DS"
+print_table < "./Nintendo - Nintendo 3DS ("[0-9]*.dat
+
+echo "## Nintendo - Nintendo 3DS (DLC)"
+print_table < "./Nintendo - Nintendo 3DS (DLC) "*.dat
+
+```
