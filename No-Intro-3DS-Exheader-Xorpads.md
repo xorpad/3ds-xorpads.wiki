@@ -30,8 +30,6 @@ z005 | Disney Art Academy (Japan) | 2A33565C
 
 Number | Title | CRC32
 -------|-------|------
-0583 | 3D Classics - Twinbee (Europe) (eShop) | B317C86D
-0584 | Mario & Sonic at the London 2012 Olympic Games - Virtual Card Album (Europe) (En,Fr,De,Es,It) (eShop) | CBC51EAE
 z013 | Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It) (Legit Cia) | 05C29425
 z335 | Big Hero 6 Full Movie 3D (Japan) (eShop) (Video) | E60B03FD
 z336 | Kirby - Right Back At Ya! (USA) (eShop) (Video) | C4FA9582
@@ -2167,8 +2165,8 @@ Number | Title | CRC32 | Exheader Xorpad
 0580 | Kirby's Star Stacker (Europe) (GB) (Virtual Console) | 81505A54 | [000400000008AD00](../raw/master/000400000008AD00.81505a54.Main.exheader.xorpad)
 0581 | Kirby's Pinball Land (Europe) (GB) (Virtual Console) | C8C5A346 | [000400000008B100](../raw/master/000400000008B100.c8c5a346.Main.exheader.xorpad)
 0582 | Hako Boy! Mouhito Hako (Japan) (eShop) | 0E177DEE | [000400000017F800](../raw/master/000400000017F800.0e177dee.Main.exheader.xorpad)
-0583 | 3D Classics - Twinbee (Europe) (eShop) | B317C86D | 
-0584 | Mario & Sonic at the London 2012 Olympic Games - Virtual Card Album (Europe) (En,Fr,De,Es,It) (eShop) | CBC51EAE | 
+0583 | 3D Classics - Twinbee (Europe) (eShop) | B317C86D | [0004000000055300](../raw/master/0004000000055300.b317c86d.Main.exheader.xorpad)
+0584 | Mario & Sonic at the London 2012 Olympic Games - Virtual Card Album (Europe) (En,Fr,De,Es,It) (eShop) | CBC51EAE | [0004000000080F00](../raw/master/0004000000080F00.cbc51eae.Main.exheader.xorpad)
 z013 | Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It) (Legit Cia) | 05C29425 | 
 z029 | Hikuosu (Taiwan) (eShop) | 33E5CDA1 | [0004000000086800](../raw/master/0004000000086800.33e5cda1.Main.exheader.xorpad)
 z030 | Super Mario 3D Land (China) (eShop) | 3AD2972A | [0004000000089F00](../raw/master/0004000000089F00.3ad2972a.Main.exheader.xorpad)
