@@ -19,35 +19,35 @@ get_dat_files() {
 }
 
 print_table() {
-    entries=()
-    missing=()
+	entries=()
+	missing=()
 
-    while IFS="$(printf '\xac')" read -r _ title _ _ _ filename crc _; do
-        [ -n "$crc" ] || continue
-	[[ "${filename,,}" == *.3ds ]] || continue
-        xorpad=$(echo *.${crc,,}.Main.exheader.xorpad)
-        read -r number _ title <<< "$title"
-        entries+=("$number | $title | $crc | ${xorpad:+"[${xorpad:0:16}](../raw/master/$xorpad)"}")
-        if [ -z "$xorpad" ]; then
-            missing+=("$number | $title | $crc")
-        fi
-    done
+	while IFS="$(printf '\xac')" read -r _ title _ _ _ filename crc _; do
+		[ -n "$crc" ] || continue
+		[[ "${filename,,}" == *.3ds ]] || continue
+		xorpad=$(echo *.${crc,,}.Main.exheader.xorpad)
+		read -r number _ title <<< "$title"
+		entries+=("$number | $title | $crc | ${xorpad:+"[${xorpad:0:16}](../raw/master/$xorpad)"}")
+		if [ -z "$xorpad" ]; then
+			missing+=("$number | $title | $crc")
+		fi
+	done
 
-    if [ "$1" = missing -a ${#missing[@]} -gt 0 ]; then
-        echo
-        echo "Number | Title | CRC32"
-        echo "-------|-------|------"
+	if [ "$1" = missing -a ${#missing[@]} -gt 0 ]; then
+		echo
+		echo "Number | Title | CRC32"
+		echo "-------|-------|------"
 
-        printf '%s\n' "${missing[@]}"
-    fi
+		printf '%s\n' "${missing[@]}"
+	fi
 
-    if [ "$1" != missing ]; then
-        echo
-        echo "Number | Title | CRC32 | Exheader Xorpad"
-        echo "-------|-------|-------|----------------"
-        printf '%s\n' "${entries[@]}"
-    fi
-    echo
+	if [ "$1" != missing ]; then
+		echo
+		echo "Number | Title | CRC32 | Exheader Xorpad"
+		echo "-------|-------|-------|----------------"
+		printf '%s\n' "${entries[@]}"
+	fi
+	echo
 }
 
 rm -f *.dat
