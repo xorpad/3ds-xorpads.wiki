@@ -1,4 +1,119 @@
-# No-Intro 3DS Exheader Xorpads
+### Navigate this page:
+1. [Missing Nintendo - Nintendo 3DS](#missing-nintendo---nintendo-3ds)
+1. [Missing Nintendo - Nintendo 3DS (DLC)](#missing-nintendo---nintendo-3ds-dlc)
+1. [Nintendo - Nintendo 3DS](#nintendo---nintendo-3ds)
+1. [Nintendo - Nintendo 3DS (DLC)](#nintendo---nintendo-3ds-dlc)
+
+## Missing Nintendo - Nintendo 3DS
+
+Number | Title | CRC32
+-------|-------|------
+1475 | Disney Anna to Yuki no Joou - Olaf no Okurimono (Japan) | 265DA045
+1476 | Haikyu!! Cross Team Match! (Japan) | 09E69960
+z005 | Disney Art Academy (Japan) | 2A33565C
+
+## Missing Nintendo - Nintendo 3DS (DLC)
+
+Number | Title | CRC32
+-------|-------|------
+0003 | Poke Transporter (World) (En,Ja,Fr,De,Es,It,Ko) (eShop) | 3D267685
+0004 | Pokemon Bank (World) (En,Ja,Fr,De,Es,It,Ko) (eShop) | BD0D1BB4
+0005 | Pokemon X - Update 1.2 (World) (En,Ja,Fr,De,Es,It,Ko) | 5D61D3B3
+0006 | Pokemon Y - Update 1.2 (World) (En,Ja,Fr,De,Es,It,Ko) | 0E2FFAB0
+0007 | Monster Hunter 3 Ultimate Data Transfer Program (Europe) (En,Fr,De,Es,It) (eShop) | A3C164B0
+0008 | Mutant Mudds (Europe) (Demo) (eShop) | 8F497C21
+0009 | Nintendo Letter Box (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (Rev 2) (eShop) | BB73447C
+0010 | Save Data Transfer Tool (World) (En,Fr,De,Es,It,Pt,Ru) (eShop) | 4FD4AAFE
+0011 | Super Mario Bros. Deluxe (Europe) (GBC) (Virtual Console, CIA) | 51170579
+0012 | YouTube (Europe) (En,Fr,De,Es,It,Pt,Ru) (eShop) | 362BA751
+0013 | Adventure Time - Explore the Dungeon Because I DON'T KNOW! - Update 1.1 (Europe) | B4A8F6F0
+0014 | LEGO Legends of Chima - Laval's Journey - Update 1.1 (Europe) | 2F469090
+0015 | Mario & Luigi - Dream Team Bros. - Update 1.1 (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) | CB62C4A1
+0016 | Mario Kart 7 - Update 1.1 (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) | EEEE664F
+0017 | New Style Boutique - Update 1.1 (Europe) (En,Fr,De,Es,It) | 172C8408
+0018 | Secret Mysteries in London - Update 1.1 (Europe) (En,Fr,De,Nl) | A1DB905E
+0019 | Shin Megami Tensei - Devil Survivor Overclocked - Update 1.1 (Europe) | 8C53DDE8
+0020 | Steel Diver - Update 1.1 (Europe) (En,Fr,De,Es,It) | A6CF93B7
+0021 | LEGO Movie Videogame, The - Update 1.1 (Europe) (En,Fr,Es,It,Nl,Da) | 077D6C64
+0079 | New Super Mario Bros. 2 (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (eShop) | 9FFF29A0
+0080 | New Super Mario Bros. 2 (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (DLC) | D3C11663
+0155 | Pokemon X - Update 1.3 (World) (En,Ja,Fr,De,Es,It,Ko) | F31A9C23
+0156 | Pokemon Y - Update 1.3 (World) (En,Ja,Fr,De,Es,It,Ko) | 96781FBD
+0161 | NES Jumping Mario (Europe) (Theme) | 96457200
+0583 | 3D Classics - Twinbee (Europe) (eShop) | B317C86D
+0584 | Mario & Sonic at the London 2012 Olympic Games - Virtual Card Album (Europe) (En,Fr,De,Es,It) (eShop) | CBC51EAE
+z001 | Animal Crossing - New Leaf (Europe) (En,Fr,De,Es,It) (Legit Cia) | 1CD27F7F
+z002 | Animal Crossing New Leaf (USA) (Legit Cia) | 26E11C49
+z003 | Fire Emblem Awakening (Europe) (En,Fr,De,Es,It) (Legit Cia) | 65E6C44F
+z004 | Fire Emblem Awakening (USA) (Legit CIA) | 14007A6D
+z005 | Kirby Triple Deluxe (Europe) (En,Fr,De,Es,It) (Legit Cia) | 2E088183
+z006 | Legend of Zelda, The - Majoras Mask (Europe) (En,Fr,De,Es,It) (Legit Cia) | 8D2FC35C
+z007 | Luigi's Mansion - Dark Moon (USA) (En,Fr,Es) (Legit Cia) | 9CCA9654
+z008 | Luigi's Mansion 2 (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (Legit Cia) | 769FA5DC
+z009 | Mario & Luigi - Dream Team (USA) (En,Fr,Es) (Legit Cia) | 683B0601
+z010 | Mario Kart 7 (Europe) (En,Fr,De,Es,Nl,Pt,Ru) (Legit Cia) | 765B2540
+z011 | Mario Kart 7 (USA) (En,Fr,Es) (Legit Cia) | EDFEFAFF
+z012 | Monster Hunter 3 Ultimate (Europe) (En,Fr,De,Es,It) (Legit Cia) | 00BD5E4E
+z013 | Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It) (Legit Cia) | 05C29425
+z014 | Monster Hunter 4 Ultimate (USA) (Legit Cia) | 3EF5F928
+z015 | New Super Mario Bros. 2 Gold Edition (USA) (Legit Cia) | 79F74900
+z016 | New Super Mario Bros. 2 Special Edition (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (Legit Cia) | 5F332341
+z017 | Pokemon - Alpha Sapphire (World) (En,Ja,Fr,De,Es,It,Ko) (Legit Cia) | FE03F4E7
+z018 | Pokemon - Omega Ruby (World) (En,Ja,Fr,De,Es,It,Ko) (Legit Cia) | 43E37E2A
+z019 | Pokemon X (World) (En,Ja,Fr,De,Es,It,Ko) (Legit Cia) | 6086CD4F
+z020 | Pokemon Y (World) (En,Ja,Fr,De,Es,It,Ko) (Legit Cia) | DE6DAB18
+z021 | Super Mario 3D Land (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (Legit Cia) | EC5B7A9E
+z022 | Super Mario 3D Land (USA) (Legit Cia) | 8174F92D
+z023 | Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (Legit Cia) | 305DA24D
+z024 | Tomodachi Collection - Shin Seikatsu (Japan) (Legit Cia) | E09BD704
+z025 | Tomodachi Life (Europe) (En,Fr,De,Es) (Legit Cia) | 2BAD7B05
+z026 | New Super Mario Bros. 2 (Japan) (Legit Cia) | 6688510F
+z027 | Animal Crossing - Happy Home Designer (Europe) (En,Fr,De,Es,It) (Legit Cia) | 6134DAE1
+z028 | Yo-Kai Watch (USA) (Legit Cia) | 06FE7E91
+z140 | Mini-Mario & Friends - amiibo Challenge (Japan) (eShop) | C70D0CDA
+z174 | AiRace Xeno (Europe) (eShop) | 1D2B7F8E
+z234 | Petit Novel Series - Harvest December (Europe) (eShop) | CE11F56F
+z301 | Legend of Dark Witch, The - Chronicle 2D ACT (Europe) (Rev 1) (eShop) | FBF6C871
+z302 | Bingo de NouTore - BinTore (Japan) (eShop) | 9C2DDF14
+z303 | Blast 'Em Bunnies (USA) (eShop) | 045C4A48
+z304 | Real Dasshutsu Game x Nintendo 3DS - Chou Hakai Keikaku Kara no Dasshutsu (Japan) (eShop) | 42FF8B38
+z305 | Sadame (Europe) (eShop) | 8345E657
+z306 | NicoNico (Japan) (Rev 1) (eShop) | EB5A142C
+z307 | Recochoku (Japan) (eShop) | F1BED092
+z308 | Bravely Default (Tappuri Muryou de Asoberu Ban) (Japan) (eShop) | 93198BD0
+z309 | IRONFALL Invasion (USA) (Rev 2) (eShop) | A3AB2654
+z310 | Fullblox (Europe) (eShop) | 001CF3F9
+z311 | Stretchmo (USA) (eShop) | ED6E4F46
+z312 | PUZZLEBOX setup (USA) (eShop) | 65C619A4
+z313 | 3D Fantasy Zone - Opa-Opa Bros. (USA) (eShop) | CE4BB2F1
+z314 | Castle Conqueror EX (USA) (eShop) | 08DFBB0F
+z315 | Gunman Clive 2 (USA) (eShop) | C26A0423
+z316 | European Conqueror 3D (USA) (eShop) | 909C0E27
+z317 | 2048 (USA) (eShop) | D6513220
+z318 | Toy Stunt Bike (USA) (eShop) | AE033E79
+z319 | Dementium Remastered (Europe) (eShop) | 80046827
+z320 | Kung Fu Rabbit (USA) (eShop) | DD76E059
+z321 | Return to PopoloCrois - A Story of Seasons Fairytale (Europe) (eShop) | 261DAA18
+z322 | Tappingo (USA) (eShop) | D3B8446C
+z323 | My Style Studio - Hair Salon (USA) (eShop) | 5CD95AF9
+z324 | Order Up!! (USA) (eShop) | 244B63D5
+z325 | Dillon's Rolling Western - The Last Ranger (USA) (eShop) | FB77F29C
+z326 | Guild02 - Kaijuu ga Deru Kinyoubi (Japan) (eShop) | A000EA00
+z327 | Justice Chronicles (Europe) (eShop) | E3DD9973
+z328 | Edge (USA) (eShop) | 76EDA094
+z329 | Cube Tactics (USA) (eShop) | 519B7F86
+z330 | Samurai Sword Destiny (USA) (eShop) | 7D5A8957
+z331 | 1001 Spikes (USA) (Rev 1) (eShop) | 7BF79C2B
+z332 | Rising Board 3D (USA) (eShop) | 7F5D6951
+z333 | Boulder Dash-XL 3D (USA) (eShop) | 349700D9
+z334 | Petit Novel Series - Harvest December (Europe) (Rev 1) (eShop) | 38FFDA9A
+z335 | Big Hero 6 Full Movie 3D (Japan) (eShop) (Video) | E60B03FD
+z336 | Kirby - Right Back At Ya! (USA) (eShop) (Video) | C4FA9582
+z337 | Rabi Laby 3 (USA) (eShop) | 4BEB22B2
+z338 | AeternoBlade (USA) (eShop) | 7828FC62
+z339 | Justice Chronicles (USA) | 5FE2D5F7
+z340 | Cut the Rope (USA) (eShop) | F0AB8F45
+z341 | Darts Up 3D (USA) (eShop) | 6423D93F
 
 ## Nintendo - Nintendo 3DS
 
@@ -1478,8 +1593,6 @@ Number | Title | CRC32 | Exheader Xorpad
 1472 | Luv Me Buddies Wonderland (Europe) (En,Fr,De,Es,It) | 5A719DC5 | [000400000014A100.5a719dc5.Main.exheader.xorpad](../raw/master/000400000014A100.5a719dc5.Main.exheader.xorpad)
 1473 | Mario & Sonic at the Rio 2016 Olympic Games (Europe) (En,Fr,De,Es,It,Nl) | E22D7C1B | [000400000017E300.e22d7c1b.Main.exheader.xorpad](../raw/master/000400000017E300.e22d7c1b.Main.exheader.xorpad)
 1474 | Mario & Luigi RPG - Paper Mario MIX (Japan) | 8DACDB8D | [0004000000132600.8dacdb8d.Main.exheader.xorpad](../raw/master/0004000000132600.8dacdb8d.Main.exheader.xorpad)
-1475 | Disney Anna to Yuki no Joou - Olaf no Okurimono (Japan) | 265DA045 |
-1476 | Haikyu!! Cross Team Match! (Japan) | 09E69960 |
 x001 | AR Games (Europe) (En,Fr,De,Es,It) (Demo) (Kiosk) | 75F6BFF8 | [0004000000049F00.75f6bff8.Main.exheader.xorpad](../raw/master/0004000000049F00.75f6bff8.Main.exheader.xorpad)
 x002 | Legend of Zelda, The - Ocarina of Time 3D (Europe) (En,Fr,De,Es,It) (Demo) (Kiosk) | 241E6FF9 | [0004000000057300.241e6ff9.Main.exheader.xorpad](../raw/master/0004000000057300.241e6ff9.Main.exheader.xorpad)
 x003 | Mario Kart 7 (Europe) (En,Fr,De,Es,It) (Demo) (Kiosk) | 35EDDCCE | [0004000000081600.35eddcce.Main.exheader.xorpad](../raw/master/0004000000081600.35eddcce.Main.exheader.xorpad)
@@ -1528,7 +1641,6 @@ z001 | Monster Hunter 4 (Taiwan) (Ja) | CB8F855B | [0004000000100900.cb8f855b.Ma
 z002 | Pokemon Y (Taiwan) (En,Ja,Fr,De,Es,It,Ko) | 56CD0777 | [0004000000055E00.56cd0777.Main.exheader.xorpad](../raw/master/0004000000055E00.56cd0777.Main.exheader.xorpad)
 z003 | Pokemon X (Taiwan) (En,Ja,Fr,De,Es,It,Ko) | 97D5F6B1 | [0004000000055D00.97d5f6b1.Main.exheader.xorpad](../raw/master/0004000000055D00.97d5f6b1.Main.exheader.xorpad)
 z004 | Skylanders SuperChargers Racing (USA) | DA974D4D | [0004000000165E00.da974d4d.Main.exheader.xorpad](../raw/master/0004000000165E00.da974d4d.Main.exheader.xorpad)
-z005 | Disney Art Academy (Japan) | 2A33565C |
 z006 | Legend of Zelda, The - Ocarina of Time 3D (Korea) | 7F1ACB35 | [000400000008F800.7f1acb35.Main.exheader.xorpad](../raw/master/000400000008F800.7f1acb35.Main.exheader.xorpad)
 z007 | Rockman Classics Collection (Japan) | 8762CF9A | [0004000000177F00.8762cf9a.Main.exheader.xorpad](../raw/master/0004000000177F00.8762cf9a.Main.exheader.xorpad)
 z008 | Mario Tennis Open (USA) (En,Fr,Es) | 87FE18B4 | [000400000007C700.87fe18b4.Main.exheader.xorpad](../raw/master/000400000007C700.87fe18b4.Main.exheader.xorpad)
@@ -1544,25 +1656,6 @@ Number | Title | CRC32 | Exheader Xorpad
 -------|-------|-------|----------------
 0001 | HarmoKnight (Europe) (En,Fr,De,Es,It) (eShop) | B7B74EA4 | [00040000000C2E00.b7b74ea4.Main.exheader.xorpad](../raw/master/00040000000C2E00.b7b74ea4.Main.exheader.xorpad)
 0002 | Phoenix Wright - Ace Attorney - Dual Destinies (Europe) (eShop) | EC407ACC | [00040000000F1E00.ec407acc.Main.exheader.xorpad](../raw/master/00040000000F1E00.ec407acc.Main.exheader.xorpad)
-0003 | Poke Transporter (World) (En,Ja,Fr,De,Es,It,Ko) (eShop) | 3D267685 |
-0004 | Pokemon Bank (World) (En,Ja,Fr,De,Es,It,Ko) (eShop) | BD0D1BB4 |
-0005 | Pokemon X - Update 1.2 (World) (En,Ja,Fr,De,Es,It,Ko) | 5D61D3B3 |
-0006 | Pokemon Y - Update 1.2 (World) (En,Ja,Fr,De,Es,It,Ko) | 0E2FFAB0 |
-0007 | Monster Hunter 3 Ultimate Data Transfer Program (Europe) (En,Fr,De,Es,It) (eShop) | A3C164B0 |
-0008 | Mutant Mudds (Europe) (Demo) (eShop) | 8F497C21 |
-0009 | Nintendo Letter Box (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (Rev 2) (eShop) | BB73447C |
-0010 | Save Data Transfer Tool (World) (En,Fr,De,Es,It,Pt,Ru) (eShop) | 4FD4AAFE |
-0011 | Super Mario Bros. Deluxe (Europe) (GBC) (Virtual Console, CIA) | 51170579 |
-0012 | YouTube (Europe) (En,Fr,De,Es,It,Pt,Ru) (eShop) | 362BA751 |
-0013 | Adventure Time - Explore the Dungeon Because I DON'T KNOW! - Update 1.1 (Europe) | B4A8F6F0 |
-0014 | LEGO Legends of Chima - Laval's Journey - Update 1.1 (Europe) | 2F469090 |
-0015 | Mario & Luigi - Dream Team Bros. - Update 1.1 (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) | CB62C4A1 |
-0016 | Mario Kart 7 - Update 1.1 (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) | EEEE664F |
-0017 | New Style Boutique - Update 1.1 (Europe) (En,Fr,De,Es,It) | 172C8408 |
-0018 | Secret Mysteries in London - Update 1.1 (Europe) (En,Fr,De,Nl) | A1DB905E |
-0019 | Shin Megami Tensei - Devil Survivor Overclocked - Update 1.1 (Europe) | 8C53DDE8 |
-0020 | Steel Diver - Update 1.1 (Europe) (En,Fr,De,Es,It) | A6CF93B7 |
-0021 | LEGO Movie Videogame, The - Update 1.1 (Europe) (En,Fr,Es,It,Nl,Da) | 077D6C64 |
 0022 | Super Mario Bros. Deluxe (Europe) (GBC) (Virtual Console) | C0290711 | [00040000000FFB00.c0290711.Main.exheader.xorpad](../raw/master/00040000000FFB00.c0290711.Main.exheader.xorpad)
 0023 | Bird Mania 3D (Europe) (En,Fr,De,Es,It) (eShop) | E01AC8B3 | [0004000000097000.e01ac8b3.Main.exheader.xorpad](../raw/master/0004000000097000.e01ac8b3.Main.exheader.xorpad)
 0024 | Liberation Maiden (Europe) (eShop) | 1E99FEE3 | [00040000000BC100.1e99fee3.Main.exheader.xorpad](../raw/master/00040000000BC100.1e99fee3.Main.exheader.xorpad)
@@ -1620,8 +1713,6 @@ Number | Title | CRC32 | Exheader Xorpad
 0076 | VVVVVV (Europe) (Rev 1) (eShop) | 680DEA3B | [0004000000096100.680dea3b.Main.exheader.xorpad](../raw/master/0004000000096100.680dea3b.Main.exheader.xorpad)
 0077 | Super Smash Bros. Special Demo Version (USA) (En,Fr,Es) (eShop) | 2B31AD09 | [000400000014C200.2b31ad09.Main.exheader.xorpad](../raw/master/000400000014C200.2b31ad09.Main.exheader.xorpad)
 0078 | Super Smash Bros. Special Demo Version (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (eShop) | E1B9D444 | [000400000014C300.e1b9d444.Main.exheader.xorpad](../raw/master/000400000014C300.e1b9d444.Main.exheader.xorpad)
-0079 | New Super Mario Bros. 2 (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (eShop) | 9FFF29A0 |
-0080 | New Super Mario Bros. 2 (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (DLC) | D3C11663 |
 0081 | Crimson Shroud (USA) (eShop) | 619F113A | [00040000000BBF00.619f113a.Main.exheader.xorpad](../raw/master/00040000000BBF00.619f113a.Main.exheader.xorpad)
 0082 | Azure Striker Gunvolt (USA) (eShop) | 5C898C63 | [000400000014C800.5c898c63.Main.exheader.xorpad](../raw/master/000400000014C800.5c898c63.Main.exheader.xorpad)
 0083 | Mighty Gunvolt (USA) (eShop) | 371BE932 | [000400000014CD00.371be932.Main.exheader.xorpad](../raw/master/000400000014CD00.371be932.Main.exheader.xorpad)
@@ -1696,13 +1787,10 @@ Number | Title | CRC32 | Exheader Xorpad
 0152 | Fluidity - Spin Cycle (USA) (eShop) | 50613043 | [00040000000AE000.50613043.Main.exheader.xorpad](../raw/master/00040000000AE000.50613043.Main.exheader.xorpad)
 0153 | Hulu Plus (USA) (eShop) | 53B6CF10 | [0004000000081700.53b6cf10.Main.exheader.xorpad](../raw/master/0004000000081700.53b6cf10.Main.exheader.xorpad)
 0154 | Monster Hunter 3 Ultimate Data Transfer Program (USA) (En,Fr,Es) (eShop) | 10E2E08F | [00040000000C6F00.10e2e08f.Main.exheader.xorpad](../raw/master/00040000000C6F00.10e2e08f.Main.exheader.xorpad)
-0155 | Pokemon X - Update 1.3 (World) (En,Ja,Fr,De,Es,It,Ko) | F31A9C23 |
-0156 | Pokemon Y - Update 1.3 (World) (En,Ja,Fr,De,Es,It,Ko) | 96781FBD |
 0157 | Steel Diver - Sub Wars (USA) (En,Fr,Es) (eShop) | B2E5B3A0 | [00040000000D7D00.b2e5b3a0.Main.exheader.xorpad](../raw/master/00040000000D7D00.b2e5b3a0.Main.exheader.xorpad)
 0158 | Swapnote (USA) (En,Fr,Es,Pt) (Rev 2) (eShop) | E8C134B8 | [0004000000051700.e8c134b8.Main.exheader.xorpad](../raw/master/0004000000051700.e8c134b8.Main.exheader.xorpad)
 0159 | Tomodachi Life - Move-In Version (USA) (eShop) | EA10B50F | [0004000000126A00.ea10b50f.Main.exheader.xorpad](../raw/master/0004000000126A00.ea10b50f.Main.exheader.xorpad)
 0160 | YouTube (USA) (En,Fr,De,Es,It,Nl,Pt,Ru) (Rev 1) (eShop) | 3C67DEF0 | [00040000000B0F00.3c67def0.Main.exheader.xorpad](../raw/master/00040000000B0F00.3c67def0.Main.exheader.xorpad)
-0161 | NES Jumping Mario (Europe) (Theme) | 96457200 |
 0162 | Picross e5 (USA) (En,Fr,Es) (eShop) | 76A2D97B | [0004000000149800.76a2d97b.Main.exheader.xorpad](../raw/master/0004000000149800.76a2d97b.Main.exheader.xorpad)
 0163 | 3D Classics - Excitebike (USA) (Rev 1) (eShop) | 0FA60F31 | [0004000000054300.0fa60f31.Main.exheader.xorpad](../raw/master/0004000000054300.0fa60f31.Main.exheader.xorpad)
 0164 | Mysterious Murasame Castle, The (Europe) (NES) (Virtual Console) | 101DB197 | [00040000000D3300.101db197.Main.exheader.xorpad](../raw/master/00040000000D3300.101db197.Main.exheader.xorpad)
@@ -2124,36 +2212,6 @@ Number | Title | CRC32 | Exheader Xorpad
 0580 | Kirby's Star Stacker (Europe) (GB) (Virtual Console) | 81505A54 | [000400000008AD00.81505a54.Main.exheader.xorpad](../raw/master/000400000008AD00.81505a54.Main.exheader.xorpad)
 0581 | Kirby's Pinball Land (Europe) (GB) (Virtual Console) | C8C5A346 | [000400000008B100.c8c5a346.Main.exheader.xorpad](../raw/master/000400000008B100.c8c5a346.Main.exheader.xorpad)
 0582 | Hako Boy! Mouhito Hako (Japan) (eShop) | 0E177DEE | [000400000017F800.0e177dee.Main.exheader.xorpad](../raw/master/000400000017F800.0e177dee.Main.exheader.xorpad)
-0583 | 3D Classics - Twinbee (Europe) (eShop) | B317C86D |
-0584 | Mario & Sonic at the London 2012 Olympic Games - Virtual Card Album (Europe) (En,Fr,De,Es,It) (eShop) | CBC51EAE |
-z001 | Animal Crossing - New Leaf (Europe) (En,Fr,De,Es,It) (Legit Cia) | 1CD27F7F |
-z002 | Animal Crossing New Leaf (USA) (Legit Cia) | 26E11C49 |
-z003 | Fire Emblem Awakening (Europe) (En,Fr,De,Es,It) (Legit Cia) | 65E6C44F |
-z004 | Fire Emblem Awakening (USA) (Legit CIA) | 14007A6D |
-z005 | Kirby Triple Deluxe (Europe) (En,Fr,De,Es,It) (Legit Cia) | 2E088183 |
-z006 | Legend of Zelda, The - Majoras Mask (Europe) (En,Fr,De,Es,It) (Legit Cia) | 8D2FC35C |
-z007 | Luigi's Mansion - Dark Moon (USA) (En,Fr,Es) (Legit Cia) | 9CCA9654 |
-z008 | Luigi's Mansion 2 (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (Legit Cia) | 769FA5DC |
-z009 | Mario & Luigi - Dream Team (USA) (En,Fr,Es) (Legit Cia) | 683B0601 |
-z010 | Mario Kart 7 (Europe) (En,Fr,De,Es,Nl,Pt,Ru) (Legit Cia) | 765B2540 |
-z011 | Mario Kart 7 (USA) (En,Fr,Es) (Legit Cia) | EDFEFAFF |
-z012 | Monster Hunter 3 Ultimate (Europe) (En,Fr,De,Es,It) (Legit Cia) | 00BD5E4E |
-z013 | Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It) (Legit Cia) | 05C29425 |
-z014 | Monster Hunter 4 Ultimate (USA) (Legit Cia) | 3EF5F928 |
-z015 | New Super Mario Bros. 2 Gold Edition (USA) (Legit Cia) | 79F74900 |
-z016 | New Super Mario Bros. 2 Special Edition (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (Legit Cia) | 5F332341 |
-z017 | Pokemon - Alpha Sapphire (World) (En,Ja,Fr,De,Es,It,Ko) (Legit Cia) | FE03F4E7 |
-z018 | Pokemon - Omega Ruby (World) (En,Ja,Fr,De,Es,It,Ko) (Legit Cia) | 43E37E2A |
-z019 | Pokemon X (World) (En,Ja,Fr,De,Es,It,Ko) (Legit Cia) | 6086CD4F |
-z020 | Pokemon Y (World) (En,Ja,Fr,De,Es,It,Ko) (Legit Cia) | DE6DAB18 |
-z021 | Super Mario 3D Land (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (Legit Cia) | EC5B7A9E |
-z022 | Super Mario 3D Land (USA) (Legit Cia) | 8174F92D |
-z023 | Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (Legit Cia) | 305DA24D |
-z024 | Tomodachi Collection - Shin Seikatsu (Japan) (Legit Cia) | E09BD704 |
-z025 | Tomodachi Life (Europe) (En,Fr,De,Es) (Legit Cia) | 2BAD7B05 |
-z026 | New Super Mario Bros. 2 (Japan) (Legit Cia) | 6688510F |
-z027 | Animal Crossing - Happy Home Designer (Europe) (En,Fr,De,Es,It) (Legit Cia) | 6134DAE1 |
-z028 | Yo-Kai Watch (USA) (Legit Cia) | 06FE7E91 |
 z029 | Hikuosu (Taiwan) (eShop) | 33E5CDA1 | [0004000000086800.33e5cda1.Main.exheader.xorpad](../raw/master/0004000000086800.33e5cda1.Main.exheader.xorpad)
 z030 | Super Mario 3D Land (China) (eShop) | 3AD2972A | [0004000000089F00.3ad2972a.Main.exheader.xorpad](../raw/master/0004000000089F00.3ad2972a.Main.exheader.xorpad)
 z031 | Tetsudou Nippon! Rosen Tabi - Nagaragawa Tetsudou Hen (Taiwan) (eShop) | 23083F8D | [0004000000136A00.23083f8d.Main.exheader.xorpad](../raw/master/0004000000136A00.23083f8d.Main.exheader.xorpad)
@@ -2265,7 +2323,6 @@ z136 | Simple DL Series Vol. 34 - The Misshitsu Kara no Dasshutsu - Fushigi Hakk
 z137 | Simple DL Series Vol. 39 - The Misshitsu Kara no Dasshutsu - Nou o Kitaeru Sports Gym Hen (Japan) (eShop) | 6992F41E | [000400000017AA00.6992f41e.Main.exheader.xorpad](../raw/master/000400000017AA00.6992f41e.Main.exheader.xorpad)
 z138 | Bloo Kid 2 (Japan) (eShop) | 9C336DC9 | [000400000016B500.9c336dc9.Main.exheader.xorpad](../raw/master/000400000016B500.9c336dc9.Main.exheader.xorpad)
 z139 | Pokemon Picross (World) (En,Ja,Fr,De,Es,It) (eShop) | 57AF96CC | [000400000017C100.57af96cc.Main.exheader.xorpad](../raw/master/000400000017C100.57af96cc.Main.exheader.xorpad)
-z140 | Mini-Mario & Friends - amiibo Challenge (Japan) (eShop) | C70D0CDA |
 z141 | 3D Classics Urban Champion (Europe) (eShop) | B8561C4E | [0004000000054F00.b8561c4e.Main.exheader.xorpad](../raw/master/0004000000054F00.b8561c4e.Main.exheader.xorpad)
 z142 | Toki Tori 3D (Europe) (En,Fr,De,Es,It) (eShop) | BD367BAD | [000400000016DC00.bd367bad.Main.exheader.xorpad](../raw/master/000400000016DC00.bd367bad.Main.exheader.xorpad)
 z143 | Johnny's Payday Panic (Europe) (En,Fr,De,Es,It) (eShop) [b] | 9841392E | [0004000000182A00.9841392e.Main.exheader.xorpad](../raw/master/0004000000182A00.9841392e.Main.exheader.xorpad)
@@ -2299,7 +2356,6 @@ z170 | Ocean Runner (Europe) (En,Fr,De,Es,It) (eShop) | CAF8C7C7 | [00040000000F
 z171 | Tappingo 2 (Europe) (eShop) | 30A1B4E7 | [000400000016C800.30a1b4e7.Main.exheader.xorpad](../raw/master/000400000016C800.30a1b4e7.Main.exheader.xorpad)
 z172 | Illvelo Dillinjah (Japan) (eShop) | F1635D58 | [0004000000136400.f1635d58.Main.exheader.xorpad](../raw/master/0004000000136400.f1635d58.Main.exheader.xorpad)
 z173 | Quell Memento (Europe) (eShop) | FD9AED5D | [0004000000117A00.fd9aed5d.Main.exheader.xorpad](../raw/master/0004000000117A00.fd9aed5d.Main.exheader.xorpad)
-z174 | AiRace Xeno (Europe) (eShop) | 1D2B7F8E |
 z175 | Simple DL Series Vol. 1 - The Misshitsu Kara no Dasshutsu - Fushigina Kuma Donaru Burger Hen (Japan) (eShop) | 9CAECDB1 | [0004000000052700.9caecdb1.Main.exheader.xorpad](../raw/master/0004000000052700.9caecdb1.Main.exheader.xorpad)
 z176 | Shovel Knight + Shovel Knight - Plague of Shadows (USA) (En,Fr,De,Es,It) (v2.2) (eShop) | 5E9B4AD8 | [0004000000119A00.5e9b4ad8.Main.exheader.xorpad](../raw/master/0004000000119A00.5e9b4ad8.Main.exheader.xorpad)
 z177 | Shovel Knight + Shovel Knight - Plague of Shadows (Europe) (En,Fr,De,Es,It) (v2.2) (eShop) | 199CBD19 | [000400000012CB00.199cbd19.Main.exheader.xorpad](../raw/master/000400000012CB00.199cbd19.Main.exheader.xorpad)
@@ -2359,7 +2415,6 @@ z230 | Metroid II - Return of Samus (USA) (Rev 1) (GB) (Virtual Console) | D0974
 z231 | Swapnote (USA) (En,Fr,Es,Pt) (Rev 1) (eShop) | 409F3A17 | [0004000000051700.409f3a17.Main.exheader.xorpad](../raw/master/0004000000051700.409f3a17.Main.exheader.xorpad)
 z232 | Legend of Zelda, The (USA) (Rev 2) (NES) (Virtual Console) | 6AD4A1E5 | [000400000006F100.6ad4a1e5.Main.exheader.xorpad](../raw/master/000400000006F100.6ad4a1e5.Main.exheader.xorpad)
 z233 | Petit Novel Series - Harvest December (USA) (eShop) | 538944F9 | [0004000000182800.538944f9.Main.exheader.xorpad](../raw/master/0004000000182800.538944f9.Main.exheader.xorpad)
-z234 | Petit Novel Series - Harvest December (Europe) (eShop) | CE11F56F |
 z235 | Legend of Zelda, The - Oracle of Seasons (Europe) (En,Fr,De,Es,It) (GBC) (Virtual Console) | AC1632E3 | [0004000000058D00.ac1632e3.Main.exheader.xorpad](../raw/master/0004000000058D00.ac1632e3.Main.exheader.xorpad)
 z236 | Donkey Kong - Original Edition (USA) (NES) (Virtual Console) | 6459C4EA | [000400000006F400.6459c4ea.Main.exheader.xorpad](../raw/master/000400000006F400.6459c4ea.Main.exheader.xorpad)
 z237 | Magic Hammer, The (USA) (eShop) | 9E343B0C | [000400000016F300.9e343b0c.Main.exheader.xorpad](../raw/master/000400000016F300.9e343b0c.Main.exheader.xorpad)
@@ -2426,37 +2481,4 @@ z297 | Pokemon Shuffle (World) (En,Ja,Fr,De,Es,It) (eShop) | 46EBD78D | [0004000
 z298 | Pokemon Shuffle (World) (En,Ja,Fr,De,Es,It) (Rev 3) (eShop) | 90DF668F | [0004000000141000.90df668f.Main.exheader.xorpad](../raw/master/0004000000141000.90df668f.Main.exheader.xorpad)
 z299 | Flipnote Studio 3D (Europe) (En,Fr,De,Es,It) (eShop) | 99BC79C4 | [00040000000C6700.99bc79c4.Main.exheader.xorpad](../raw/master/00040000000C6700.99bc79c4.Main.exheader.xorpad)
 z300 | Flipnote Studio 3D (Europe) (En,Fr,De,Es,It) (Rev 1) (eShop) | 0F669D81 | [00040000000C6700.0f669d81.Main.exheader.xorpad](../raw/master/00040000000C6700.0f669d81.Main.exheader.xorpad)
-z301 | Legend of Dark Witch, The - Chronicle 2D ACT (Europe) (Rev 1) (eShop) | FBF6C871 |
-z302 | Bingo de NouTore - BinTore (Japan) (eShop) | 9C2DDF14 |
-z303 | Blast 'Em Bunnies (USA) (eShop) | 045C4A48 |
-z304 | Real Dasshutsu Game x Nintendo 3DS - Chou Hakai Keikaku Kara no Dasshutsu (Japan) (eShop) | 42FF8B38 |
-z305 | Sadame (Europe) (eShop) | 8345E657 |
-z306 | NicoNico (Japan) (Rev 1) (eShop) | EB5A142C |
-z307 | Recochoku (Japan) (eShop) | F1BED092 |
-z308 | Bravely Default (Tappuri Muryou de Asoberu Ban) (Japan) (eShop) | 93198BD0 |
-z309 | IRONFALL Invasion (USA) (Rev 2) (eShop) | A3AB2654 |
-z310 | Fullblox (Europe) (eShop) | 001CF3F9 |
-z311 | Stretchmo (USA) (eShop) | ED6E4F46 |
-z312 | PUZZLEBOX setup (USA) (eShop) | 65C619A4 |
-z313 | 3D Fantasy Zone - Opa-Opa Bros. (USA) (eShop) | CE4BB2F1 |
-z314 | Castle Conqueror EX (USA) (eShop) | 08DFBB0F |
-z315 | Gunman Clive 2 (USA) (eShop) | C26A0423 |
-z316 | European Conqueror 3D (USA) (eShop) | 909C0E27 |
-z317 | 2048 (USA) (eShop) | D6513220 |
-z318 | Toy Stunt Bike (USA) (eShop) | AE033E79 |
-z319 | Dementium Remastered (Europe) (eShop) | 80046827 |
-z320 | Kung Fu Rabbit (USA) (eShop) | DD76E059 |
-z321 | Return to PopoloCrois - A Story of Seasons Fairytale (Europe) (eShop) | 261DAA18 |
-z322 | Tappingo (USA) (eShop) | D3B8446C |
-z323 | My Style Studio - Hair Salon (USA) (eShop) | 5CD95AF9 |
-z324 | Order Up!! (USA) (eShop) | 244B63D5 |
-z325 | Dillon's Rolling Western - The Last Ranger (USA) (eShop) | FB77F29C |
-z326 | Guild02 - Kaijuu ga Deru Kinyoubi (Japan) (eShop) | A000EA00 |
-z327 | Justice Chronicles (Europe) (eShop) | E3DD9973 |
-z328 | Edge (USA) (eShop) | 76EDA094 |
-z329 | Cube Tactics (USA) (eShop) | 519B7F86 |
-z330 | Samurai Sword Destiny (USA) (eShop) | 7D5A8957 |
-z331 | 1001 Spikes (USA) (Rev 1) (eShop) | 7BF79C2B |
-z332 | Rising Board 3D (USA) (eShop) | 7F5D6951 |
-z333 | Boulder Dash-XL 3D (USA) (eShop) | 349700D9 |
-z334 | Petit Novel Series - Harvest December (Europe) (Rev 1) (eShop) | 38FFDA9A |
+
