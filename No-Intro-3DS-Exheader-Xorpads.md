@@ -33,37 +33,6 @@ Number | Title | CRC32
 0583 | 3D Classics - Twinbee (Europe) (eShop) | B317C86D
 0584 | Mario & Sonic at the London 2012 Olympic Games - Virtual Card Album (Europe) (En,Fr,De,Es,It) (eShop) | CBC51EAE
 z013 | Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It) (Legit Cia) | 05C29425
-z304 | Real Dasshutsu Game x Nintendo 3DS - Chou Hakai Keikaku Kara no Dasshutsu (Japan) (eShop) | 42FF8B38
-z305 | Sadame (Europe) (eShop) | 8345E657
-z306 | NicoNico (Japan) (Rev 1) (eShop) | EB5A142C
-z307 | Recochoku (Japan) (eShop) | F1BED092
-z308 | Bravely Default (Tappuri Muryou de Asoberu Ban) (Japan) (eShop) | 93198BD0
-z309 | IRONFALL Invasion (USA) (Rev 2) (eShop) | A3AB2654
-z310 | Fullblox (Europe) (eShop) | 001CF3F9
-z311 | Stretchmo (USA) (eShop) | ED6E4F46
-z312 | PUZZLEBOX setup (USA) (eShop) | 65C619A4
-z313 | 3D Fantasy Zone - Opa-Opa Bros. (USA) (eShop) | CE4BB2F1
-z314 | Castle Conqueror EX (USA) (eShop) | 08DFBB0F
-z315 | Gunman Clive 2 (USA) (eShop) | C26A0423
-z316 | European Conqueror 3D (USA) (eShop) | 909C0E27
-z317 | 2048 (USA) (eShop) | D6513220
-z318 | Toy Stunt Bike (USA) (eShop) | AE033E79
-z319 | Dementium Remastered (Europe) (eShop) | 80046827
-z320 | Kung Fu Rabbit (USA) (eShop) | DD76E059
-z321 | Return to PopoloCrois - A Story of Seasons Fairytale (Europe) (eShop) | 261DAA18
-z322 | Tappingo (USA) (eShop) | D3B8446C
-z323 | My Style Studio - Hair Salon (USA) (eShop) | 5CD95AF9
-z324 | Order Up!! (USA) (eShop) | 244B63D5
-z325 | Dillon's Rolling Western - The Last Ranger (USA) (eShop) | FB77F29C
-z326 | Guild02 - Kaijuu ga Deru Kinyoubi (Japan) (eShop) | A000EA00
-z327 | Justice Chronicles (Europe) (eShop) | E3DD9973
-z328 | Edge (USA) (eShop) | 76EDA094
-z329 | Cube Tactics (USA) (eShop) | 519B7F86
-z330 | Samurai Sword Destiny (USA) (eShop) | 7D5A8957
-z331 | 1001 Spikes (USA) (Rev 1) (eShop) | 7BF79C2B
-z332 | Rising Board 3D (USA) (eShop) | 7F5D6951
-z333 | Boulder Dash-XL 3D (USA) (eShop) | 349700D9
-z334 | Petit Novel Series - Harvest December (Europe) (Rev 1) (eShop) | 38FFDA9A
 z335 | Big Hero 6 Full Movie 3D (Japan) (eShop) (Video) | E60B03FD
 z336 | Kirby - Right Back At Ya! (USA) (eShop) (Video) | C4FA9582
 z337 | Rabi Laby 3 (USA) (eShop) | 4BEB22B2
@@ -2476,37 +2445,37 @@ z300 | Flipnote Studio 3D (Europe) (En,Fr,De,Es,It) (Rev 1) (eShop) | 0F669D81 |
 z301 | Legend of Dark Witch, The - Chronicle 2D ACT (Europe) (Rev 1) (eShop) | FBF6C871 | [0004000000148500](../raw/master/0004000000148500.fbf6c871.Main.exheader.xorpad)
 z302 | Bingo de NouTore - BinTore (Japan) (eShop) | 9C2DDF14 | [0004000000190600](../raw/master/0004000000190600.9c2ddf14.Main.exheader.xorpad)
 z303 | Blast 'Em Bunnies (USA) (eShop) | 045C4A48 | [0004000000107700](../raw/master/0004000000107700.045c4a48.Main.exheader.xorpad)
-z304 | Real Dasshutsu Game x Nintendo 3DS - Chou Hakai Keikaku Kara no Dasshutsu (Japan) (eShop) | 42FF8B38 | 
-z305 | Sadame (Europe) (eShop) | 8345E657 | 
-z306 | NicoNico (Japan) (Rev 1) (eShop) | EB5A142C | 
-z307 | Recochoku (Japan) (eShop) | F1BED092 | 
-z308 | Bravely Default (Tappuri Muryou de Asoberu Ban) (Japan) (eShop) | 93198BD0 | 
-z309 | IRONFALL Invasion (USA) (Rev 2) (eShop) | A3AB2654 | 
-z310 | Fullblox (Europe) (eShop) | 001CF3F9 | 
-z311 | Stretchmo (USA) (eShop) | ED6E4F46 | 
-z312 | PUZZLEBOX setup (USA) (eShop) | 65C619A4 | 
-z313 | 3D Fantasy Zone - Opa-Opa Bros. (USA) (eShop) | CE4BB2F1 | 
-z314 | Castle Conqueror EX (USA) (eShop) | 08DFBB0F | 
-z315 | Gunman Clive 2 (USA) (eShop) | C26A0423 | 
-z316 | European Conqueror 3D (USA) (eShop) | 909C0E27 | 
-z317 | 2048 (USA) (eShop) | D6513220 | 
-z318 | Toy Stunt Bike (USA) (eShop) | AE033E79 | 
-z319 | Dementium Remastered (Europe) (eShop) | 80046827 | 
-z320 | Kung Fu Rabbit (USA) (eShop) | DD76E059 | 
-z321 | Return to PopoloCrois - A Story of Seasons Fairytale (Europe) (eShop) | 261DAA18 | 
-z322 | Tappingo (USA) (eShop) | D3B8446C | 
-z323 | My Style Studio - Hair Salon (USA) (eShop) | 5CD95AF9 | 
-z324 | Order Up!! (USA) (eShop) | 244B63D5 | 
-z325 | Dillon's Rolling Western - The Last Ranger (USA) (eShop) | FB77F29C | 
-z326 | Guild02 - Kaijuu ga Deru Kinyoubi (Japan) (eShop) | A000EA00 | 
-z327 | Justice Chronicles (Europe) (eShop) | E3DD9973 | 
-z328 | Edge (USA) (eShop) | 76EDA094 | 
-z329 | Cube Tactics (USA) (eShop) | 519B7F86 | 
-z330 | Samurai Sword Destiny (USA) (eShop) | 7D5A8957 | 
-z331 | 1001 Spikes (USA) (Rev 1) (eShop) | 7BF79C2B | 
-z332 | Rising Board 3D (USA) (eShop) | 7F5D6951 | 
-z333 | Boulder Dash-XL 3D (USA) (eShop) | 349700D9 | 
-z334 | Petit Novel Series - Harvest December (Europe) (Rev 1) (eShop) | 38FFDA9A | 
+z304 | Real Dasshutsu Game x Nintendo 3DS - Chou Hakai Keikaku Kara no Dasshutsu (Japan) (eShop) | 42FF8B38 | [0004000000124A00](../raw/master/0004000000124A00.42ff8b38.Main.exheader.xorpad)
+z305 | Sadame (Europe) (eShop) | 8345E657 | [0004000000182900](../raw/master/0004000000182900.8345e657.Main.exheader.xorpad)
+z306 | NicoNico (Japan) (Rev 1) (eShop) | EB5A142C | [0004000000109800](../raw/master/0004000000109800.eb5a142c.Main.exheader.xorpad)
+z307 | Recochoku (Japan) (eShop) | F1BED092 | [0004000000099700](../raw/master/0004000000099700.f1bed092.Main.exheader.xorpad)
+z308 | Bravely Default (Tappuri Muryou de Asoberu Ban) (Japan) (eShop) | 93198BD0 | [0004000000147800](../raw/master/0004000000147800.93198bd0.Main.exheader.xorpad)
+z309 | IRONFALL Invasion (USA) (Rev 2) (eShop) | A3AB2654 | [000400000015D800](../raw/master/000400000015D800.a3ab2654.Main.exheader.xorpad)
+z310 | Fullblox (Europe) (eShop) | 001CF3F9 | [0004000000163200](../raw/master/0004000000163200.001cf3f9.Main.exheader.xorpad)
+z311 | Stretchmo (USA) (eShop) | ED6E4F46 | [0004000000163100](../raw/master/0004000000163100.ed6e4f46.Main.exheader.xorpad)
+z312 | PUZZLEBOX setup (USA) (eShop) | 65C619A4 | [000400000015AA00](../raw/master/000400000015AA00.65c619a4.Main.exheader.xorpad)
+z313 | 3D Fantasy Zone - Opa-Opa Bros. (USA) (eShop) | CE4BB2F1 | [0004000000152300](../raw/master/0004000000152300.ce4bb2f1.Main.exheader.xorpad)
+z314 | Castle Conqueror EX (USA) (eShop) | 08DFBB0F | [0004000000146A00](../raw/master/0004000000146A00.08dfbb0f.Main.exheader.xorpad)
+z315 | Gunman Clive 2 (USA) (eShop) | C26A0423 | [000400000012D300](../raw/master/000400000012D300.c26a0423.Main.exheader.xorpad)
+z316 | European Conqueror 3D (USA) (eShop) | 909C0E27 | [0004000000119500](../raw/master/0004000000119500.909c0e27.Main.exheader.xorpad)
+z317 | 2048 (USA) (eShop) | D6513220 | [0004000000139000](../raw/master/0004000000139000.d6513220.Main.exheader.xorpad)
+z318 | Toy Stunt Bike (USA) (eShop) | AE033E79 | [0004000000125400](../raw/master/0004000000125400.ae033e79.Main.exheader.xorpad)
+z319 | Dementium Remastered (Europe) (eShop) | 80046827 | [000400000018AB00](../raw/master/000400000018AB00.80046827.Main.exheader.xorpad)
+z320 | Kung Fu Rabbit (USA) (eShop) | DD76E059 | [000400000010F700](../raw/master/000400000010F700.dd76e059.Main.exheader.xorpad)
+z321 | Return to PopoloCrois - A Story of Seasons Fairytale (Europe) (eShop) | 261DAA18 | [0004000000188F00](../raw/master/0004000000188F00.261daa18.Main.exheader.xorpad)
+z322 | Tappingo (USA) (eShop) | D3B8446C | [0004000000119800](../raw/master/0004000000119800.d3b8446c.Main.exheader.xorpad)
+z323 | My Style Studio - Hair Salon (USA) (eShop) | 5CD95AF9 | [0004000000109A00](../raw/master/0004000000109A00.5cd95af9.Main.exheader.xorpad)
+z324 | Order Up!! (USA) (eShop) | 244B63D5 | [000400000009D200](../raw/master/000400000009D200.244b63d5.Main.exheader.xorpad)
+z325 | Dillon's Rolling Western - The Last Ranger (USA) (eShop) | FB77F29C | [00040000000CC500](../raw/master/00040000000CC500.fb77f29c.Main.exheader.xorpad)
+z326 | Guild02 - Kaijuu ga Deru Kinyoubi (Japan) (eShop) | A000EA00 | [00040000000D0D00](../raw/master/00040000000D0D00.a000ea00.Main.exheader.xorpad)
+z327 | Justice Chronicles (Europe) (eShop) | E3DD9973 | [0004000000193600](../raw/master/0004000000193600.e3dd9973.Main.exheader.xorpad)
+z328 | Edge (USA) (eShop) | 76EDA094 | [0004000000108B00](../raw/master/0004000000108B00.76eda094.Main.exheader.xorpad)
+z329 | Cube Tactics (USA) (eShop) | 519B7F86 | [0004000000101C00](../raw/master/0004000000101C00.519b7f86.Main.exheader.xorpad)
+z330 | Samurai Sword Destiny (USA) (eShop) | 7D5A8957 | [000400000007FB00](../raw/master/000400000007FB00.7d5a8957.Main.exheader.xorpad)
+z331 | 1001 Spikes (USA) (Rev 1) (eShop) | 7BF79C2B | [000400000008FE00](../raw/master/000400000008FE00.7bf79c2b.Main.exheader.xorpad)
+z332 | Rising Board 3D (USA) (eShop) | 7F5D6951 | [00040000000AA100](../raw/master/00040000000AA100.7f5d6951.Main.exheader.xorpad)
+z333 | Boulder Dash-XL 3D (USA) (eShop) | 349700D9 | [00040000000FD400](../raw/master/00040000000FD400.349700d9.Main.exheader.xorpad)
+z334 | Petit Novel Series - Harvest December (Europe) (Rev 1) (eShop) | 38FFDA9A | [0004000000182400](../raw/master/0004000000182400.38ffda9a.Main.exheader.xorpad)
 z335 | Big Hero 6 Full Movie 3D (Japan) (eShop) (Video) | E60B03FD | 
 z336 | Kirby - Right Back At Ya! (USA) (eShop) (Video) | C4FA9582 | 
 z337 | Rabi Laby 3 (USA) (eShop) | 4BEB22B2 | 
