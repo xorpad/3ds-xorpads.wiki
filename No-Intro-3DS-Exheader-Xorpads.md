@@ -52,7 +52,7 @@ Number | Title | CRC32 | Exheader Xorpad
 
 Number | Title | CRC32 | Exheader Xorpad
 -------|-------|-------|----------------
-z001 | Binding of Isaac - Rebirth, The (USA) (eShop) | 6DEE3D72 | [000400000F700800](../raw/master/000400000F700800.6dee3d72.Main.exheader.xorpad)
+z001 | Binding of Isaac - Rebirth, The (USA) (eShop) | 6DEE3D72 | [000400000F700800](../raw/master/xorpads/Nintendo - New Nintendo 3DS (DLC)/000400000F700800.6dee3d72.Main.exheader.xorpad)
 z002 | Binding of Isaac - Rebirth, The (USA) (v1.051) (eShop) | BBD6860F | [000400000F700800](../raw/master/000400000F700800.bbd6860f.Main.exheader.xorpad)
 z003 | Binding of Isaac - Rebirth, The (USA) (v1.052) (eShop) | 3F8A3535 | [000400000F700800](../raw/master/000400000F700800.3f8a3535.Main.exheader.xorpad)
 z004 | Donkey Kong Country (USA, Europe) (SNES) (Virtual Console) | B028A6CA | [000400000F701B00](../raw/master/000400000F701B00.b028a6ca.Main.exheader.xorpad)
